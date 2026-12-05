@@ -114,10 +114,10 @@
 <script>
   (function() {
     // 1. ここに好きな合言葉（鍵）を設定してください
-    const SECRET_KEY = "neroli"; 
+    const SECRET_KEY = "Project: STELLA"; 
 
     // 2. あなたのnote記事のURL（鍵なしでアクセスされた時の案内先）
-    const NOTE_URL = "https://note.com/preview/na669aca37ae1?prev_access_key=f77d855cbc8653a5d7c3836f516edd4e"; 
+    const NOTE_URL = "https://note.com"; 
 
     const STORAGE_KEY = "app_unlocked_status";
     const urlParams = new URLSearchParams(window.location.search);
@@ -1443,12 +1443,11 @@
         });
 
 // 鍵が正しい時だけ script.js を読み込む
-  if (localStorage.getItem("app_unlocked_status") === "neroli") { // ←ここも設定した鍵と同じにする
+  if (localStorage.getItem("app_unlocked_status") === "Project: STELLA") { // ←ここも設定した鍵と同じにする
     const s = document.createElement("script");
     s.src = "script.js";
     document.body.appendChild(s);
   }
-
 
     </script>
 
@@ -1469,7 +1468,7 @@
   box-sizing: border-box;
   pointer-events: none;
 ">
-  <span>© 2026 ネロリの小部屋 / note購入者専用アプリ</span>
+  <span>© 2026 Project: STELLA. All Rights Reserved. </span>
   <span style="opacity: 0.5; margin: 0 6px;">|</span>
   <button type="button" onclick="document.getElementById('ae-license-dialog').showModal()" style="
     pointer-events: auto;
